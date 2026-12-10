@@ -111,6 +111,7 @@
 - `src/universe/` 标的池模块。
 - `src/costs/` 成本模型模块。
 - `docs/markets-101.md`：个人总结的市场对比 Cheatsheet。
+- `notebooks/M02_markets_101.ipynb`：交易日历 / 隔夜日内分解 / 成本分解与年化拖累 / 标的池点时正确性的量化验证。
 
 **推荐资源**
 - 📖 《Options, Futures, and Other Derivatives》— John Hull（第 1–5 章）

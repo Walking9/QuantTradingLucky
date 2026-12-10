@@ -90,8 +90,9 @@ QuantTradingLucky/
 - [x] M2：市场基础与成本模型（标的池、手续费与滑点模型）
 - [x] M3：时间序列与技术分析（指标库构建、ARMA/GARCH、协整分析）
 - [x] M4：因子投资与 Alpha 研究入门（`factors/` + 4 个因子的测试报告 + 智能代理网络层）
-- [x] **M5 (进行中)**：自研向量化回测引擎 v0.1（`backtest.VectorEngine` + `PerformanceReport`，38 个单测 + `notebooks/M05_backtest_traps.ipynb` 演示 4 大回测陷阱）
-- [ ] M6：经典策略复现与评价（动量 / 均线 / 风险平价）
+- [x] M5：自研向量化回测引擎 v0.1（`backtest.VectorEngine` + `PerformanceReport`，38 个单测 + `notebooks/M05_backtest_traps.ipynb` 演示 4 大回测陷阱；与 vectorbt 偏差 0.44%）
+- [x] M6：经典策略复现与评价 —— 3 个策略包（`momentum_us_monthly_top20` / `dual_ma_a_daily_vol_filter` / `risk_parity_multi_asset`）+ 共享评测层 `strategies.evaluation`（IS/OOS + Walk-Forward + DSR + 参数敏感性 + 归因）+ [`reports/strategies/`](reports/strategies/README.md) 3 份研究报告；测试共 459 个（详见 [M6 月报](docs/monthly-review/2026-06_M6_review.md)）
+- [ ] M7：多因子模型与组合优化（≥15 因子合成 + `cvxpy` 组合优化器）
 - [ ] ...
 
 ## 📝 惯例
