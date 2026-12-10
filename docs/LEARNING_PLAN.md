@@ -235,8 +235,9 @@
 4. 每个策略产出标准报告：策略描述、假设、回测、稳健性测试（参数敏感性、不同区间）、归因、局限性。
 
 **交付物**
-- `strategies/momentum_us/`、`strategies/dual_ma_a/`、`strategies/risk_parity_multi/`
+- `strategies/momentum_us_monthly_top20/`、`strategies/dual_ma_a_daily_vol_filter/`、`strategies/risk_parity_multi_asset/`（各含 README / config.yaml / strategy.py / run_backtest.py / reports/）
 - `reports/strategies/`：3 份完整的策略研究报告。
+- `notebooks/M06_classic_strategies.ipynb`：三策略端到端复现（九个指标逐位复算）、横向对比（换手 / 成本拖累 / DSR）、零假设与植入真边的 DSR 对照、参数地形、负结果读法、风险平价的钱-风险分离、IS/OOS 切点扰动、相关性，以及真实 PIT 横截面的缺口量化。
 
 **推荐资源**
 - 📄 Jegadeesh & Titman (1993) Returns to Buying Winners…
